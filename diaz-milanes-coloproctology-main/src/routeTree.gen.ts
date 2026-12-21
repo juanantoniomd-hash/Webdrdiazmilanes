@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AvisoLegalRouteImport } from './routes/aviso-legal'
 import { Route as PoliticaDePrivacidadRouteImport } from './routes/politica-de-privacidad'
+import { Route as PoliticaDeCookiesRouteImport } from './routes/politica-de-cookies'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +29,44 @@ const PoliticaDePrivacidadRoute = PoliticaDePrivacidadRouteImport.update({
   path: '/politica-de-privacidad',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PoliticaDeCookiesRoute = PoliticaDeCookiesRouteImport.update({
+  id: '/politica-de-cookies',
+  path: '/politica-de-cookies',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
+  '/politica-de-cookies': typeof PoliticaDeCookiesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
+  '/politica-de-cookies': typeof PoliticaDeCookiesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/aviso-legal': typeof AvisoLegalRoute
   '/politica-de-privacidad': typeof PoliticaDePrivacidadRoute
+  '/politica-de-cookies': typeof PoliticaDeCookiesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/aviso-legal' | '/politica-de-privacidad'
+  fullPaths: '/' | '/aviso-legal' | '/politica-de-privacidad' | '/politica-de-cookies'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/aviso-legal' | '/politica-de-privacidad'
-  id: '__root__' | '/' | '/aviso-legal' | '/politica-de-privacidad'
+  to: '/' | '/aviso-legal' | '/politica-de-privacidad' | '/politica-de-cookies'
+  id: '__root__' | '/' | '/aviso-legal' | '/politica-de-privacidad' | '/politica-de-cookies'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AvisoLegalRoute: typeof AvisoLegalRoute
   PoliticaDePrivacidadRoute: typeof PoliticaDePrivacidadRoute
+  PoliticaDeCookiesRoute: typeof PoliticaDeCookiesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +92,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PoliticaDePrivacidadRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/politica-de-cookies': {
+      id: '/politica-de-cookies'
+      path: '/politica-de-cookies'
+      fullPath: '/politica-de-cookies'
+      preLoaderRoute: typeof PoliticaDeCookiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +106,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AvisoLegalRoute: AvisoLegalRoute,
   PoliticaDePrivacidadRoute: PoliticaDePrivacidadRoute,
+  PoliticaDeCookiesRoute: PoliticaDeCookiesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

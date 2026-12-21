@@ -79,7 +79,8 @@ function PoliticaPrivacidad() {
       <LegalSection title="4. Cookies">
         <p>
           Nuestro proveedor de alojamiento instala una única cookie estrictamente necesaria. Sirve para que todas las
-          páginas que usted carga procedan de la misma versión del sitio. No contiene información sobre usted y caduca
+          páginas que usted carga procedan de la misma versión del sitio. Puede consultar más información en la{" "}
+          <Link to="/politica-de-cookies">política de cookies</Link>. No contiene información sobre usted y caduca
           en un máximo de 7 días.
         </p>
         <p>Este sitio web no utiliza cookies publicitarias ni de seguimiento.</p>

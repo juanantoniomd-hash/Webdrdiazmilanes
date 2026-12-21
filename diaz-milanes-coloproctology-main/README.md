@@ -27,6 +27,7 @@ npm run dev
 ## Fotografías originales integradas
 
 Se han incorporado las cuatro fotografías originales facilitadas por el propietario en `src/assets/`: retrato profesional, fotografía de quirófano en blanco y negro, acreditación formativa y fotografía de planificación quirúrgica. Las imágenes se importan localmente y no dependen de rutas de Lovable.
-"# Webdrdiazmilanes" 
-"# Webdrdiazmilanes" 
-"# Webdrdiazmilanes" 
+
+## Política de cookies
+
+Se ha añadido la página `/politica-de-cookies`, enlazada desde el pie de página y desde la política de privacidad. El texto refleja la configuración de cookies descrita actualmente en la política de privacidad: una cookie técnica estrictamente necesaria del alojamiento, con duración máxima indicada de siete días, y ausencia de cookies publicitarias o de seguimiento. Antes de publicar en un hosting distinto, compruebe las cookies reales del dominio y actualice proveedor, nombre, finalidad y duración si cambian.

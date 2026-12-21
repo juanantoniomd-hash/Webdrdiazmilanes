@@ -160,6 +160,9 @@ export function SiteFooter() {
           <Link to="/politica-de-privacidad" className="hover:text-brass-soft">
             Política de privacidad
           </Link>
+          <Link to="/politica-de-cookies" className="hover:text-brass-soft">
+            Política de cookies
+          </Link>
         </span>
       </div>
     </footer>
